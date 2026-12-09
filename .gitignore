@@ -1,0 +1,19 @@
+# C / C++ Compiled Binaries
+*.exe
+*.out
+*.o
+*.obj
+
+# Java Compiled Bytecode
+*.class
+*.jar
+*.war
+
+# IDE & Editor Configs
+.vscode/
+.idea/
+*.iml
+
+# OS Files
+.DS_Store
+Thumbs.db
