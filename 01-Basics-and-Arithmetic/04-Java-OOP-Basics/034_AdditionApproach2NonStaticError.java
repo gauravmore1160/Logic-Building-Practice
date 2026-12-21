@@ -1,0 +1,38 @@
+//Approch 2
+
+import java.util.Scanner;
+
+ class Program34
+{
+    public int Addition(int iNo1,int iNo2)
+    {
+            int iAns=0;
+            iAns=iNo1+iNo2;
+            return iAns;
+    }
+    public static void main(String A[])
+    {
+
+           Scanner scanner=null;
+            int iValue1=0,iVlaue2=0,iResult=0;
+
+           scanner=new Scanner(System.in);
+
+           System.out.println("Enter first number");
+           iValue1=scanner.nextInt();
+
+           System.out.println("Enter second number");
+           iVlaue2=scanner.nextInt();
+
+           
+
+         iResult=Addition(iValue1+iVlaue2);       //Bussiness logic ////error
+
+         System.out.println("Addition is: "+iResult);
+           
+           
+           
+
+    }
+    
+}
