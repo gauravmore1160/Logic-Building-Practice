@@ -1,0 +1,30 @@
+//Approch 1
+
+import java.util.Scanner;
+
+ class Program33
+{
+    public static void main(String A[])
+    {
+
+           Scanner scanner=null;
+            int iValue1=0,iVlaue2=0,iResult=0;
+
+           scanner=new Scanner(System.in);
+
+           System.out.println("Enter first number");
+           iValue1=scanner.nextInt();
+
+           System.out.println("Enter second number");
+           iVlaue2=scanner.nextInt();
+
+         iResult=iValue1+iVlaue2;       //Bussiness logic
+
+         System.out.println("Addition is: "+iResult);
+           
+           
+           
+
+    }
+    
+}
